@@ -1,0 +1,251 @@
+graph "Word Graph" {
+	los [label=los]
+	gobiernos [label=gobiernos]
+	los -- gobiernos
+	los [label=los]
+	arboles [label=arboles]
+	los -- arboles
+	los [label=los]
+	habitantes [label=habitantes]
+	los -- habitantes
+	los [label=los]
+	rayos [label=rayos]
+	los -- rayos
+	los [label=los]
+	centros [label=centros]
+	los -- centros
+	gobiernos [label=gobiernos]
+	municipales [label=municipales]
+	gobiernos -- municipales
+	de [label=de]
+	ciudades [label=ciudades]
+	de -- ciudades
+	de [label=de]
+	clima [label=clima]
+	de -- clima
+	de [label=de]
+	arborizacian [label=arborizacian]
+	de -- arborizacian
+	de [label=de]
+	sombra [label=sombra]
+	de -- sombra
+	de [label=de]
+	la [label=la]
+	de -- la
+	de [label=de]
+	manera [label=manera]
+	de -- manera
+	de [label=de]
+	diferentes [label=diferentes]
+	de -- diferentes
+	de [label=de]
+	otras [label=otras]
+	de -- otras
+	de [label=de]
+	vida [label=vida]
+	de -- vida
+	ciudades [label=ciudades]
+	pueblos [label=pueblos]
+	ciudades -- pueblos
+	ciudades [label=ciudades]
+	tropicales [label=tropicales]
+	ciudades -- tropicales
+	pueblos [label=pueblos]
+	tropicales [label=tropicales]
+	pueblos -- tropicales
+	tropicales [label=tropicales]
+	tiene [label=tiene]
+	tropicales -- tiene
+	clima [label=clima]
+	calido [label=calido]
+	clima -- calido
+	calido [label=calido]
+	deben [label=deben]
+	calido -- deben
+	deben [label=deben]
+	implementar [label=implementar]
+	deben -- implementar
+	implementar [label=implementar]
+	programas [label=programas]
+	implementar -- programas
+	arborizacian [label=arborizacian]
+	masiva [label=masiva]
+	arborizacian -- masiva
+	arborizacian [label=arborizacian]
+	en [label=en]
+	arborizacian -- en
+	masiva [label=masiva]
+	cuando [label=cuando]
+	masiva -- cuando
+	arboles [label=arboles]
+	plantas [label=plantas]
+	arboles -- plantas
+	en [label=en]
+	la [label=la]
+	en -- la
+	en [label=en]
+	el [label=el]
+	en -- el
+	en [label=en]
+	medellan [label=medellan]
+	en -- medellan
+	en [label=en]
+	do [label=do]
+	en -- do
+	la [label=la]
+	calles [label=calles]
+	la -- calles
+	la [label=la]
+	temperatura [label=temperatura]
+	la -- temperatura
+	la [label=la]
+	regian [label=regian]
+	la -- regian
+	la [label=la]
+	diversidad [label=diversidad]
+	la -- diversidad
+	la [label=la]
+	vegetacian [label=vegetacian]
+	la -- vegetacian
+	la [label=la]
+	ciudad [label=ciudad]
+	la -- ciudad
+	calles [label=calles]
+	le [label=le]
+	calles -- le
+	le [label=le]
+	permiten [label=permiten]
+	le -- permiten
+	habitantes [label=habitantes]
+	caminar [label=caminar]
+	habitantes -- caminar
+	manera [label=manera]
+	segura [label=segura]
+	manera -- segura
+	segura [label=segura]
+	sin [label=sin]
+	segura -- sin
+	sin [label=sin]
+	tener [label=tener]
+	sin -- tener
+	tener [label=tener]
+	que [label=que]
+	tener -- que
+	que [label=que]
+	someterse [label=someterse]
+	que -- someterse
+	que [label=que]
+	lograron [label=lograron]
+	que -- lograron
+	someterse [label=someterse]
+	todo [label=todo]
+	someterse -- todo
+	todo [label=todo]
+	el [label=el]
+	todo -- el
+	el [label=el]
+	tiempo [label=tiempo]
+	el -- tiempo
+	el [label=el]
+	centro [label=centro]
+	el -- centro
+	el [label=el]
+	medio [label=medio]
+	el -- medio
+	rayos [label=rayos]
+	solares [label=solares]
+	rayos -- solares
+	temperatura [label=temperatura]
+	del [label=del]
+	temperatura -- del
+	centros [label=centros]
+	urbanos [label=urbanos]
+	centros -- urbanos
+	urbanos [label=urbanos]
+	desciende [label=desciende]
+	urbanos -- desciende
+	desciende [label=desciende]
+	cuando [label=cuando]
+	desciende -- cuando
+	cuando [label=cuando]
+	se [label=se]
+	cuando -- se
+	se [label=se]
+	siembran [label=siembran]
+	se -- siembran
+	se [label=se]
+	aumenta [label=aumenta]
+	se -- aumenta
+	se [label=se]
+	crearon [label=crearon]
+	se -- crearon
+	plantas [label=plantas]
+	son [label=son]
+	plantas -- son
+	diferentes [label=diferentes]
+	especies [label=especies]
+	diferentes -- especies
+	diversidad [label=diversidad]
+	no [label=no]
+	diversidad -- no
+	no [label=no]
+	solo [label=solo]
+	no -- solo
+	vegetacian [label=vegetacian]
+	sino [label=sino]
+	vegetacian -- sino
+	otras [label=otras]
+	formas [label=formas]
+	otras -- formas
+	vida [label=vida]
+	como [label=como]
+	vida -- como
+	como [label=como]
+	invertebrados [label=invertebrados]
+	como -- invertebrados
+	invertebrados [label=invertebrados]
+	aves [label=aves]
+	invertebrados -- aves
+	medellan [label=medellan]
+	colombia [label=colombia]
+	medellan -- colombia
+	crearon [label=crearon]
+	corredores [label=corredores]
+	crearon -- corredores
+	corredores [label=corredores]
+	verdes [label=verdes]
+	corredores -- verdes
+	lograron [label=lograron]
+	reducir [label=reducir]
+	lograron -- reducir
+	do [label=do]
+	grados [label=grados]
+	do -- grados
+	del [label=del]
+	sector [label=sector]
+	del -- sector
+	sector [label=sector]
+	asa [label=asa]
+	sector -- asa
+	asa [label=asa]
+	pues [label=pues]
+	asa -- pues
+	pues [label=pues]
+	crear [label=crear]
+	pues -- crear
+	tiene [label=tiene]
+	muchos [label=muchos]
+	tiene -- muchos
+	muchos [label=muchos]
+	beneficios [label=beneficios]
+	muchos -- beneficios
+	beneficios [label=beneficios]
+	para [label=para]
+	beneficios -- para
+	para [label=para]
+	sus [label=sus]
+	para -- sus
+	medio [label=medio]
+	ambiente [label=ambiente]
+	medio -- ambiente
+}
