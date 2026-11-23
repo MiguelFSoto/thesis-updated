@@ -1,0 +1,22 @@
+Class_degree_centralitylow	Class_degree_centralityhigh	Class_betweenness_centralitylow	Class_betweenness_centralitymedium	Class_betweenness_centralityhigh	Class_closeness_centralitylow	Class_closeness_centralitymedium	Class_closeness_centralityhigh	Class_eigenvector_centralitylow	Class_eigenvector_centralitymedium	Class_eigenvector_centralityhigh	
+
+0	1	0	0	1	0	0	1	0	0	1	
+0	1	0	0	1	0	1	0	0	0	1	
+0	1	0	1	0	1	0	0	0	0	1	
+0	1	1	0	0	0	0	1	0	0	1	
+0	1	0	1	0	0	1	0	0	0	1	
+0	1	1	0	0	0	1	0	0	0	1	
+0	1	0	1	0	0	0	1	0	0	1	
+1	0	1	0	0	0	1	0	0	0	1	
+0	1	0	1	0	1	0	0	0	1	0	
+0	1	0	1	0	0	0	1	0	1	0	
+0	1	0	0	1	0	0	1	0	1	0	
+0	1	0	0	1	0	1	0	0	1	0	
+1	0	1	0	0	0	1	0	0	1	0	
+0	1	0	1	0	0	1	0	0	1	0	
+1	0	1	0	0	0	0	1	0	1	0	
+1	0	1	0	0	1	0	0	0	1	0	
+1	0	1	0	0	0	1	0	1	0	0	
+0	1	0	1	0	1	0	0	1	0	0	
+0	1	0	1	0	0	1	0	1	0	0	
+1	0	1	0	0	1	0	0	1	0	0	

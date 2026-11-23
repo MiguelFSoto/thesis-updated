@@ -1,0 +1,270 @@
+<domain size="20">
+ <object index="0" name="en" selected="true"></object>
+ <object index="1" name="todo" selected="true"></object>
+ <object index="2" name="que" selected="true"></object>
+ <object index="3" name="sombra" selected="true"></object>
+ <object index="4" name="medio" selected="true"></object>
+ <object index="5" name="pueblos" selected="true"></object>
+ <object index="6" name="do" selected="true"></object>
+ <object index="7" name="tiempo" selected="true"></object>
+ <object index="8" name="lograron" selected="true"></object>
+ <object index="9" name="calles" selected="true"></object>
+ <object index="10" name="temperatura" selected="true"></object>
+ <object index="11" name="muchos" selected="true"></object>
+ <object index="12" name="ambiente" selected="true"></object>
+ <object index="13" name="le" selected="true"></object>
+ <object index="14" name="regian" selected="true"></object>
+ <object index="15" name="reducir" selected="true"></object>
+ <object index="16" name="solo" selected="true"></object>
+ <object index="17" name="implementar" selected="true"></object>
+ <object index="18" name="centros" selected="true"></object>
+ <object index="19" name="aves" selected="true"></object>
+</domain>
+<codomain size="11">
+ <attribute index="0" name="Class_degree_centralitylow" selected="true"></attribute>
+ <attribute index="1" name="Class_degree_centralityhigh" selected="true"></attribute>
+ <attribute index="2" name="Class_betweenness_centralitylow" selected="true"></attribute>
+ <attribute index="3" name="Class_betweenness_centralitymedium" selected="true"></attribute>
+ <attribute index="4" name="Class_betweenness_centralityhigh" selected="true"></attribute>
+ <attribute index="5" name="Class_closeness_centralitylow" selected="true"></attribute>
+ <attribute index="6" name="Class_closeness_centralitymedium" selected="true"></attribute>
+ <attribute index="7" name="Class_closeness_centralityhigh" selected="true"></attribute>
+ <attribute index="8" name="Class_eigenvector_centralitylow" selected="true"></attribute>
+ <attribute index="9" name="Class_eigenvector_centralitymedium" selected="true"></attribute>
+ <attribute index="10" name="Class_eigenvector_centralityhigh" selected="true"></attribute>
+</codomain>
+<context>
+ <down-arrow object="en" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="en" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="en" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <both-arrows object="en" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <incidence object="en" attribute="Class_betweenness_centralityhigh"></incidence>
+ <both-arrows object="en" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="en" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="en" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="en" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="en" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="en" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <down-arrow object="todo" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="todo" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="todo" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <both-arrows object="todo" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <incidence object="todo" attribute="Class_betweenness_centralityhigh"></incidence>
+ <both-arrows object="todo" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="todo" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="todo" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="todo" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="todo" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="todo" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <down-arrow object="que" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="que" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="que" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="que" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="que" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <incidence object="que" attribute="Class_closeness_centralitylow"></incidence>
+ <both-arrows object="que" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <both-arrows object="que" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="que" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="que" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="que" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <both-arrows object="sombra" attribute="Class_degree_centralitylow"></both-arrows>
+ <incidence object="sombra" attribute="Class_degree_centralityhigh"></incidence>
+ <incidence object="sombra" attribute="Class_betweenness_centralitylow"></incidence>
+ <both-arrows object="sombra" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <both-arrows object="sombra" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="sombra" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="sombra" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="sombra" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="sombra" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="sombra" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="sombra" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <down-arrow object="medio" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="medio" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="medio" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="medio" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="medio" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="medio" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="medio" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="medio" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="medio" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="medio" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="medio" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <both-arrows object="pueblos" attribute="Class_degree_centralitylow"></both-arrows>
+ <incidence object="pueblos" attribute="Class_degree_centralityhigh"></incidence>
+ <incidence object="pueblos" attribute="Class_betweenness_centralitylow"></incidence>
+ <both-arrows object="pueblos" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <both-arrows object="pueblos" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="pueblos" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="pueblos" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="pueblos" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="pueblos" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="pueblos" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="pueblos" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <down-arrow object="do" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="do" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="do" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="do" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="do" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="do" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="do" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="do" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="do" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="do" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="do" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <incidence object="tiempo" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="tiempo" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="tiempo" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="tiempo" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="tiempo" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <both-arrows object="tiempo" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="tiempo" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="tiempo" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="tiempo" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <both-arrows object="tiempo" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <incidence object="tiempo" attribute="Class_eigenvector_centralityhigh"></incidence>
+ <down-arrow object="lograron" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="lograron" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="lograron" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="lograron" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="lograron" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <incidence object="lograron" attribute="Class_closeness_centralitylow"></incidence>
+ <both-arrows object="lograron" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <both-arrows object="lograron" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="lograron" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="lograron" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="lograron" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="calles" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="calles" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="calles" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="calles" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="calles" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="calles" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="calles" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="calles" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="calles" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="calles" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="calles" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="temperatura" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="temperatura" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="temperatura" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <both-arrows object="temperatura" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <incidence object="temperatura" attribute="Class_betweenness_centralityhigh"></incidence>
+ <both-arrows object="temperatura" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="temperatura" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="temperatura" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="temperatura" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="temperatura" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="temperatura" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="muchos" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="muchos" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="muchos" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <both-arrows object="muchos" attribute="Class_betweenness_centralitymedium"></both-arrows>
+ <incidence object="muchos" attribute="Class_betweenness_centralityhigh"></incidence>
+ <both-arrows object="muchos" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="muchos" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="muchos" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="muchos" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="muchos" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="muchos" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <incidence object="ambiente" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="ambiente" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="ambiente" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="ambiente" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="ambiente" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <both-arrows object="ambiente" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="ambiente" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="ambiente" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="ambiente" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="ambiente" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="ambiente" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="le" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="le" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="le" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="le" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="le" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="le" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="le" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="le" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="le" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="le" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="le" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <incidence object="regian" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="regian" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="regian" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="regian" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="regian" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <both-arrows object="regian" attribute="Class_closeness_centralitylow"></both-arrows>
+ <both-arrows object="regian" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <incidence object="regian" attribute="Class_closeness_centralityhigh"></incidence>
+ <both-arrows object="regian" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="regian" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="regian" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <incidence object="reducir" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="reducir" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="reducir" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="reducir" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="reducir" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <incidence object="reducir" attribute="Class_closeness_centralitylow"></incidence>
+ <both-arrows object="reducir" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <both-arrows object="reducir" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <both-arrows object="reducir" attribute="Class_eigenvector_centralitylow"></both-arrows>
+ <incidence object="reducir" attribute="Class_eigenvector_centralitymedium"></incidence>
+ <both-arrows object="reducir" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <incidence object="solo" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="solo" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="solo" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="solo" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="solo" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <both-arrows object="solo" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="solo" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="solo" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <incidence object="solo" attribute="Class_eigenvector_centralitylow"></incidence>
+ <both-arrows object="solo" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <both-arrows object="solo" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="implementar" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="implementar" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="implementar" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="implementar" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="implementar" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <incidence object="implementar" attribute="Class_closeness_centralitylow"></incidence>
+ <both-arrows object="implementar" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <both-arrows object="implementar" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <incidence object="implementar" attribute="Class_eigenvector_centralitylow"></incidence>
+ <both-arrows object="implementar" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <both-arrows object="implementar" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <down-arrow object="centros" attribute="Class_degree_centralitylow"></down-arrow>
+ <incidence object="centros" attribute="Class_degree_centralityhigh"></incidence>
+ <both-arrows object="centros" attribute="Class_betweenness_centralitylow"></both-arrows>
+ <incidence object="centros" attribute="Class_betweenness_centralitymedium"></incidence>
+ <both-arrows object="centros" attribute="Class_betweenness_centralityhigh"></both-arrows>
+ <both-arrows object="centros" attribute="Class_closeness_centralitylow"></both-arrows>
+ <incidence object="centros" attribute="Class_closeness_centralitymedium"></incidence>
+ <both-arrows object="centros" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <incidence object="centros" attribute="Class_eigenvector_centralitylow"></incidence>
+ <both-arrows object="centros" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <both-arrows object="centros" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+ <incidence object="aves" attribute="Class_degree_centralitylow"></incidence>
+ <both-arrows object="aves" attribute="Class_degree_centralityhigh"></both-arrows>
+ <incidence object="aves" attribute="Class_betweenness_centralitylow"></incidence>
+ <down-arrow object="aves" attribute="Class_betweenness_centralitymedium"></down-arrow>
+ <down-arrow object="aves" attribute="Class_betweenness_centralityhigh"></down-arrow>
+ <incidence object="aves" attribute="Class_closeness_centralitylow"></incidence>
+ <both-arrows object="aves" attribute="Class_closeness_centralitymedium"></both-arrows>
+ <both-arrows object="aves" attribute="Class_closeness_centralityhigh"></both-arrows>
+ <incidence object="aves" attribute="Class_eigenvector_centralitylow"></incidence>
+ <both-arrows object="aves" attribute="Class_eigenvector_centralitymedium"></both-arrows>
+ <both-arrows object="aves" attribute="Class_eigenvector_centralityhigh"></both-arrows>
+</context>
+<lattice>
+ <attribute-seed attribute="Class_betweenness_centralitymedium" x="25.908112974275934" y="16.845346642774484" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_eigenvector_centralityhigh" x="1.0" y="1.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_closeness_centralityhigh" x="-3.017463022288399" y="1.9917399946221448" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_eigenvector_centralitymedium" x="-8.046568059435728" y="3.9834799892442896" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_degree_centralitylow" x="-32.0" y="13.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_degree_centralityhigh" x="25.908112974275934" y="16.845346642774484" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_betweenness_centralitylow" x="-32.0" y="13.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_closeness_centralitymedium" x="-35.0" y="6.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_eigenvector_centralitylow" x="40.0" y="31.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_betweenness_centralityhigh" x="14.0" y="3.0" z="0.0"></attribute-seed>
+ <attribute-seed attribute="Class_closeness_centralitylow" x="-37.0" y="29.0" z="0.0"></attribute-seed>
+</lattice>
